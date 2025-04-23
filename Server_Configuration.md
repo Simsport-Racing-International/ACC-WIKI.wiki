@@ -139,8 +139,8 @@ Connected clients will use this Port to stream the car positions and is used for
 
 registerToLobby
 
--   0 = This server is not registered in the backend. the server is declared →[Private Multiplayer](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Variants_of_Servers "Multiplayer Overview"). Is useful for LAN sessions.
--   1 = this server register to the backend. the server is declared →[Public Multiplayer](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Variants_of_Servers "Multiplayer Overview").
+-   0 = This server is not registered in the backend. the server is declared →[Private Multiplayer](#Variants_of_Servers "Multiplayer Overview"). Is useful for LAN sessions.
+-   1 = this server register to the backend. the server is declared →[Public Multiplayer](#Variants_of_Servers "Multiplayer Overview").
 
 maxConnections
 
@@ -215,7 +215,7 @@ Defines the Racecraft Rating (RC) that a user must have to join this server
 
 password
 
-Password required to enter this server. If a password is set, the server is declared →[Private Multiplayer](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Variants_of_Servers "Multiplayer Overview").
+Password required to enter this server. If a password is set, the server is declared →[Private Multiplayer](#Variants_of_Servers "Multiplayer Overview").
 
 spectatorPassword
 
@@ -237,11 +237,11 @@ Will save an entry list at the end of any Qualifying session. This can be a quic
 
 isRaceLocked
 
-If set to 0, the server will allow joining during a race session. Is not useful in →[Public Multiplayer](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Variants_of_Servers "Multiplayer Overview"), as the user-server matching will ignore ongoing race sessions.
+If set to 0, the server will allow joining during a race session. Is not useful in →[Public Multiplayer](#Variants_of_Servers "Multiplayer Overview"), as the user-server matching will ignore ongoing race sessions.
 
 shortFormationLap
 
--   0 = one formation lap - Useful for →[Private Multiplayer](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Variants_of_Servers "Multiplayer Overview")
+-   0 = one formation lap - Useful for →[Private Multiplayer](#Variants_of_Servers "Multiplayer Overview")
 -   1 = short formation lap
 
 formationLapType
@@ -313,14 +313,14 @@ ambientTemp
 
 Sets the baseline ambient temperature in °C.
 
--   →[Race Weekend Simulation](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Race_weekend "Multiplayer Overview")
+-   →[Race Weekend Simulation](#Race_weekend "Multiplayer Overview")
 -   cloudLevel
 -   rain
 -   weatherRandomness
 
 cloudLevel
 
-Sets the baseline cloud level, →[Race Weekend Simulation](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Race_weekend "Multiplayer Overview").
+Sets the baseline cloud level, →[Race Weekend Simulation](#Race_weekend "Multiplayer Overview").
 
 -   Values 0.0, 0.1, .... 1.0
 
@@ -395,7 +395,7 @@ Session starting hour of the day
 
 dayOfWeekend
 
-Race weekend day / →[Race Weekend Simulation](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/Multiplayer_Overview#Race_weekend "Multiplayer Overview"):
+Race weekend day / →[Race Weekend Simulation](#Race_weekend "Multiplayer Overview"):
 
 -   1 = Friday
 -   2 = Saturday
@@ -565,8 +565,6 @@ disableAutoLights
 -   1 = Forces the equivalent assist option to “off”
 
 ### entrylist.json
-
-[Acc-wiki server entrylists.jpg](https://web.archive.org/web/20241203060437/https://www.acc-wiki.info/wiki/File:Acc-wiki_server_entrylists.jpg)
 
 Using entry lists a server admin can setup special roles that link drivers (by Steam Id) to those configuration entries.
 
@@ -1150,6 +1148,6 @@ Let’s the server console print the current network connection quality data. Ty
 
 ## References
 
-1.  test your configurations with an [Online Syntax Check](https://web.archive.org/web/20241203060437/https://jsonformatter.curiousconcept.com/).
+1.  test your configurations with an [Online Syntax Check](https://jsonformatter.curiousconcept.com/).
 2.  Server Admin Handbook (PDF) - find in ACC Install under ..:\\Steam\\steamapps\\common\\Assetto Corsa Competizione\\server
-3.  Server Admin Handbook (Forum) - [https://www.assettocorsa.net/forum/index.php?threads/the-server-admin-handbook-thread.59017](https://web.archive.org/web/20241203060437/https://www.assettocorsa.net/forum/index.php?threads/the-server-admin-handbook-thread.59017)
+3.  Server Admin Handbook (Forum) - [https://www.assettocorsa.net/forum/index.php?threads/the-server-admin-handbook-thread.59017](https://www.assettocorsa.net/forum/index.php?threads/the-server-admin-handbook-thread.59017)
